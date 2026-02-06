@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jobs – HireReady</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-flex">
+      <h1 class="logo">HireReady</h1>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="jobs.html">Jobs</a>
+        <a href="company.html">Companies</a>
+        <a href="auth.html" class="btn btn-primary">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Jobs Listing -->
+  <section class="section">
+    <div class="container" style="display:flex; gap:20px;">
+
+      <!-- Filters Sidebar (UI only) -->
+      <aside class="card" style="width:260px;">
+        <h3>Filters</h3><br />
+        <p><strong>Job Type</strong></p>
+        <label><input type="checkbox" /> Full Time</label><br />
+        <label><input type="checkbox" /> Part Time</label><br />
+        <label><input type="checkbox" /> Remote</label><br /><br />
+
+        <p><strong>Experience</strong></p>
+        <label><input type="checkbox" /> Fresher</label><br />
+        <label><input type="checkbox" /> 1–3 Years</label><br />
+        <label><input type="checkbox" /> 3+ Years</label>
+      </aside>
+
+      <!-- Job Cards Grid -->
+      <div style="flex:1;">
+        <div class="grid-2">
+
+          <div class="card">
+            <h4>Frontend Developer</h4>
+            <p>TechCorp Pvt Ltd</p>
+            <span class="badge">₹6–8 LPA</span>
+            <p>Skills:</p>
+            <span class="badge">HTML</span>
+            <span class="badge">CSS</span>
+            <span class="badge">React</span><br /><br />
+            <a href="job-detail.html" class="btn btn-primary">View Details</a>
+          </div>
+
+          <div class="card">
+            <h4>UI / UX Designer</h4>
+            <p>DesignHub</p>
+            <span class="badge">₹5–7 LPA</span>
+            <p>Skills:</p>
+            <span class="badge">Figma</span>
+            <span class="badge">UI</span>
+            <span class="badge">UX</span><br /><br />
+            <a href="job-detail.html" class="btn btn-primary">View Details</a>
+          </div>
+
+          <div class="card">
+            <h4>Backend Developer</h4>
+            <p>CloudSoft</p>
+            <span class="badge">₹7–10 LPA</span>
+            <p>Skills:</p>
+            <span class="badge">Node</span>
+            <span class="badge">API</span>
+            <span class="badge">DB</span><br /><br />
+            <a href="job-detail.html" class="btn btn-primary">View Details</a>
+          </div>
+
+          <div class="card">
+            <h4>Digital Marketer</h4>
+            <p>Growthify</p>
+            <span class="badge">₹4–6 LPA</span>
+            <p>Skills:</p>
+            <span class="badge">SEO</span>
+            <span class="badge">Ads</span>
+            <span class="badge">Content</span><br /><br />
+            <a href="job-detail.html" class="btn btn-primary">View Details</a>
+          </div>
+
+        </div>
+
+        <!-- Pagination UI -->
+        <div style="margin-top:30px; text-align:center;">
+          <button class="btn">Prev</button>
+          <button class="btn btn-primary">1</button>
+          <button class="btn">2</button>
+          <button class="btn">Next</button>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 HireReady</p>
+    </div>
+  </footer>
+
+</body>
+</html>
